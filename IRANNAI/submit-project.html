@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ثبت پروژه | IRANNAI</title>
+  <link rel="stylesheet" href="submit-project.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">IRAN<span>NAI</span></a>
+    <a class="back-link" href="index.html">بازگشت به صفحه اصلی ←</a>
+  </header>
+
+  <main class="container">
+    <div class="intro">
+      <span class="eyebrow">شروع یک همکاری حرفه‌ای</span>
+      <h1>پروژه‌ات را ثبت کن</h1>
+      <p>جزئیات پروژه را وارد کن تا متخصصان مناسب بتوانند پیشنهاد همکاری ارسال کنند.</p>
+    </div>
+
+    <form id="projectForm" class="form-card">
+      <div class="section-title">
+        <span>01</span>
+        <div>
+          <h2>اطلاعات پروژه</h2>
+          <p>عنوان و توضیحات پروژه را مشخص کن.</p>
+        </div>
+      </div>
+
+      <label for="title">عنوان پروژه *</label>
+      <input id="title" name="title" required maxlength="100"
+        placeholder="مثلاً طراحی فروشگاه اینترنتی با وردپرس">
+
+      <label for="description">شرح کامل پروژه *</label>
+      <textarea id="description" name="description" required minlength="20"
+        maxlength="3000" rows="6"
+        placeholder="دقیقاً توضیح بده چه کاری باید انجام شود و چه انتظاراتی داری..."></textarea>
+
+      <div class="grid">
+        <div>
+          <label for="category">دسته‌بندی *</label>
+          <select id="category" name="category" required>
+            <option value="">انتخاب دسته‌بندی</option>
+            <option value="طراحی سایت">طراحی سایت</option>
+            <option value="سئو و بازاریابی">سئو و بازاریابی</option>
+            <option value="برنامه‌نویسی">برنامه‌نویسی</option>
+            <option value="طراحی گرافیک و UI/UX">طراحی گرافیک و UI/UX</option>
+            <option value="محتوا و ترجمه">محتوا و ترجمه</option>
+            <option value="معماری و طراحی داخلی">معماری و طراحی داخلی</option>
+            <option value="خدمات اداری و کسب‌وکار">خدمات اداری و کسب‌وکار</option>
+          </select>
+        </div>
+        <div>
+          <label for="budget">بودجه پیشنهادی (تومان) *</label>
+          <input id="budget" name="budget" type="number" min="1000"
+            required placeholder="مثلاً 15000000">
+        </div>
+      </div>
+
+      <div class="grid">
+        <div>
+          <label for="deadline">زمان تحویل موردنظر *</label>
+          <select id="deadline" name="deadline" required>
+            <option value="">انتخاب زمان</option>
+            <option value="کمتر از یک هفته">کمتر از یک هفته</option>
+            <option value="۱ تا ۲ هفته">۱ تا ۲ هفته</option>
+            <option value="۲ تا ۴ هفته">۲ تا ۴ هفته</option>
+            <option value="۱ تا ۲ ماه">۱ تا ۲ ماه</option>
+            <option value="بیش از ۲ ماه">بیش از ۲ ماه</option>
+            <option value="قابل مذاکره">قابل مذاکره</option>
+          </select>
+        </div>
+        <div>
+          <label for="city">شهر</label>
+          <input id="city" name="city" maxlength="60" placeholder="مثلاً تهران">
+        </div>
+      </div>
+
+      <div class="section-title contact-title">
+        <span>02</span>
+        <div>
+          <h2>اطلاعات تماس</h2>
+          <p>انتخاب نمایش شماره تماس در اختیار خودت است.</p>
+        </div>
+      </div>
+
+      <label for="phone">شماره تماس</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel"
+        placeholder="مثلاً 09123456789" maxlength="20">
+
+      <label class="privacy-option">
+        <input type="checkbox" id="showPhone" name="showPhone">
+        <span>
+          <strong>نمایش عمومی شماره تماس</strong>
+          <small>با فعال‌کردن این گزینه، شماره تماس در آگهی برای بازدیدکنندگان نمایش داده می‌شود.</small>
+        </span>
+      </label>
+
+      <div class="notice">
+        <strong>نکته مهم:</strong>
+        در این نسخه اطلاعات فقط در حافظه مرورگر همین دستگاه ذخیره می‌شود.
+        برای انتشار عمومی آگهی‌ها باید نسخه سرور و پایگاه داده راه‌اندازی شود.
+      </div>
+
+      <button type="submit" class="submit-btn">ثبت پروژه در پیش‌نمایش</button>
+      <p id="formMessage" class="message" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>© تمامی حقوق برای IRANNAI محفوظ است.</footer>
+  <script src="submit-project.js"></script>
+</body>
+</html>

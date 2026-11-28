@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>جزئیات پروژه | IRANNAI</title>
+  <meta name="description" content="مشاهده جزئیات پروژه و ارسال پیشنهاد همکاری در بازار پروژه IRANNAI">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project-details.css">
+</head>
+
+<body class="project-details-body">
+
+  <!-- HEADER -->
+  <header class="ir-header">
+    <div class="ir-header-inner container">
+
+      <a href="index.html" class="ir-brand">
+        <span class="ir-brand-symbol">I</span>
+        <span class="ir-brand-name">IRAN<span>NAI</span></span>
+      </a>
+
+      <nav class="ir-nav">
+        <a href="index.html">خانه</a>
+        <a href="index.html#categories">دسته‌بندی‌ها</a>
+        <a href="index.html#projects">پروژه‌ها</a>
+        <a href="submit-project.html">ثبت پروژه</a>
+      </nav>
+
+      <a href="submit-project.html" class="ir-header-action">
+        <span>+</span>
+        ثبت پروژه جدید
+      </a>
+
+    </div>
+  </header>
+
+  <main class="details-page">
+
+    <!-- HERO -->
+    <section class="project-hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-grid"></div>
+
+      <div class="container hero-content">
+
+        <div class="details-breadcrumb">
+          <a href="index.html">صفحه اصلی</a>
+          <span>/</span>
+          <a href="index.html#projects">پروژه‌ها</a>
+          <span>/</span>
+          <span>جزئیات پروژه</span>
+        </div>
+
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          IRANNAI PROJECT SPACE
+        </div>
+
+        <div class="hero-heading">
+          <div>
+            <div class="hero-project-label">فرصت همکاری جدید</div>
+            <h1 id="projectTitle">در حال بارگذاری پروژه...</h1>
+            <p class="hero-description">
+              جزئیات پروژه را بررسی کن و پیشنهاد همکاری خودت را برای کارفرما ارسال کن.
+            </p>
+          </div>
+
+          <div class="hero-orbit">
+            <div class="orbit-ring orbit-ring-one"></div>
+            <div class="orbit-ring orbit-ring-two"></div>
+            <div class="orbit-core">
+              <span>IR</span>
+            </div>
+            <div class="orbit-point"></div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-tags">
+            <span class="hero-tag" id="projectCategory">دسته‌بندی پروژه</span>
+            <span class="hero-tag hero-tag-status">
+              <span></span>
+              آماده دریافت پیشنهاد
+            </span>
+          </div>
+
+          <div class="hero-meta">
+            <span>
+              <span class="meta-icon">⌖</span>
+              <strong id="projectCity">-</strong>
+            </span>
+            <span>
+              <span class="meta-icon">◷</span>
+              <strong id="projectDate">-</strong>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="details-content">
+      <div class="container">
+
+        <div id="projectDetails" class="details-layout">
+
+          <!-- PROJECT INFORMATION -->
+          <div class="details-main-column">
+
+            <section class="detail-panel description-panel">
+
+              <div class="panel-heading">
+                <div class="panel-heading-icon">01</div>
+                <div>
+                  <span class="panel-overline">PROJECT OVERVIEW</span>
+                  <h2>درباره این پروژه</h2>
+                </div>
+              </div>
+
+              <div class="panel-body">
+                <p id="projectDescription"></p>
+              </div>
+
+            </section>
+
+            <section class="detail-panel specifications-panel">
+
+              <div class="panel-heading">
+                <div class="panel-heading-icon">02</div>
+                <div>
+                  <span class="panel-overline">PROJECT SPECIFICATIONS</span>
+                  <h2>اطلاعات و شرایط پروژه</h2>
+                </div>
+              </div>
+
+              <div class="specification-grid">
+
+                <div class="specification-item">
+                  <div class="specification-icon budget-icon">ت</div>
+                  <div>
+                    <span>بودجه پیشنهادی</span>
+                    <strong id="projectBudget">-</strong>
+                  </div>
+                </div>
+
+                <div class="specification-item">
+                  <div class="specification-icon deadline-icon">◷</div>
+                  <div>
+                    <span>مهلت انجام</span>
+                    <strong id="projectDeadline">-</strong>
+                  </div>
+                </div>
+
+                <div class="specification-item">
+                  <div class="specification-icon location-icon">⌖</div>
+                  <div>
+                    <span>موقعیت پروژه</span>
+                    <strong id="projectCityCopy">در انتظار اطلاعات</strong>
+                  </div>
+                </div>
+
+                <div class="specification-item">
+                  <div class="specification-icon status-icon">✓</div>
+                  <div>
+                    <span>وضعیت پروژه</span>
+                    <strong>در انتظار پیشنهاد</strong>
+                  </div>
+                </div>
+
+              </div>
+
+              <div id="contactBox" class="contact-box" hidden>
+                <div class="contact-icon">☎</div>
+                <div>
+                  <span>راه ارتباطی کارفرما</span>
+                  <strong id="projectPhone"></strong>
+                </div>
+              </div>
+
+            </section>
+
+            <section class="detail-panel process-panel">
+
+              <div class="panel-heading">
+                <div class="panel-heading-icon">03</div>
+                <div>
+                  <span class="panel-overline">HOW IT WORKS</span>
+                  <h2>مراحل همکاری</h2>
+                </div>
+              </div>
+
+              <div class="process-steps">
+
+                <div class="process-step">
+                  <span class="process-number">01</span>
+                  <div>
+                    <strong>بررسی پروژه</strong>
+                    <p>شرح و شرایط پروژه را با دقت مطالعه کن.</p>
+                  </div>
+                </div>
+
+                <div class="process-step">
+                  <span class="process-number">02</span>
+                  <div>
+                    <strong>ارسال پیشنهاد</strong>
+                    <p>مبلغ، زمان و توضیحات همکاری را ثبت کن.</p>
+                  </div>
+                </div>
+
+                <div class="process-step">
+                  <span class="process-number">03</span>
+                  <div>
+                    <strong>بررسی توسط کارفرما</strong>
+                    <p>کارفرما پیشنهاد تو را بررسی خواهد کرد.</p>
+                  </div>
+                </div>
+
+              </div>
+
+            </section>
+
+          </div>
+
+          <!-- OFFER SIDEBAR -->
+          <aside class="details-sidebar">
+
+            <div class="offer-card">
+
+              <div class="offer-card-top">
+                <div class="offer-card-symbol">✦</div>
+                <span>FREELANCER SPACE</span>
+              </div>
+
+              <h2>این فرصت می‌تونه شروع همکاری بعدی تو باشه.</h2>
+
+              <p class="offer-intro">
+                پیشنهاد حرفه‌ای خودت رو ثبت کن و توانایی‌هات رو به کارفرما نشون بده.
+              </p>
+
+              <div class="offer-divider"></div>
+
+              <div class="offer-form-title">
+                <span>ثبت پیشنهاد همکاری</span>
+                <small>اطلاعات پیشنهادت رو وارد کن</small>
+              </div>
+
+              <form id="offerForm">
+
+                <label for="freelancerName">نام و نام خانوادگی</label>
+                <input
+                  type="text"
+                  id="freelancerName"
+                  placeholder="نام کامل شما"
+                  required
+                >
+
+                <label for="offerPrice">مبلغ پیشنهادی (تومان)</label>
+                <div class="input-with-icon">
+                  <input
+                    type="number"
+                    id="offerPrice"
+                    min="1"
+                    placeholder="مثلاً ۵۰۰۰۰۰۰"
+                    required
+                  >
+                  <span>تومان</span>
+                </div>
+
+                <label for="offerDuration">زمان تحویل پروژه</label>
+                <input
+                  type="text"
+                  id="offerDuration"
+                  placeholder="مثلاً ۷ روز کاری"
+                  required
+                >
+
+                <label for="offerDescription">توضیحات پیشنهاد</label>
+                <textarea
+                  id="offerDescription"
+                  rows="5"
+                  placeholder="توضیح بده چطور این پروژه را انجام می‌دهی و چه ارزشی به کارفرما اضافه می‌کنی..."
+                  required
+                ></textarea>
+
+                <button type="submit" class="offer-submit">
+                  <span>ارسال پیشنهاد همکاری</span>
+                  <span class="submit-arrow">←</span>
+                </button>
+
+                <div class="offer-security">
+                  <span>◈</span>
+                  نسخه نمایشی؛ بدون پرداخت واقعی
+                </div>
+
+              </form>
+
+            </div>
+
+            <div class="sidebar-note">
+              <div class="sidebar-note-icon">i</div>
+              <div>
+                <strong>یک پیشنهاد حرفه‌ای بنویس</strong>
+                <p>
+                  توضیحات دقیق و زمان‌بندی واقع‌بینانه می‌تونه شانس انتخاب پیشنهادت رو بیشتر کنه.
+                </p>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+
+        <!-- NOT FOUND -->
+        <div id="projectNotFound" class="not-found" hidden>
+          <div class="not-found-symbol">!</div>
+          <h2>پروژه موردنظر پیدا نشد</h2>
+          <p>ممکن است این پروژه حذف شده باشد یا لینک آن معتبر نباشد.</p>
+          <a href="index.html">بازگشت به صفحه پروژه‌ها</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="ir-footer">
+    <div class="container ir-footer-inner">
+      <a href="index.html" class="ir-brand footer-brand">
+        <span class="ir-brand-symbol">I</span>
+        <span class="ir-brand-name">IRAN<span>NAI</span></span>
+      </a>
+
+      <p>جایی برای اتصال ایده‌ها به توانایی‌ها.</p>
+
+      <span class="footer-copy">© IRANNAI 2026</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="project-details.js"></script>
+
+</body>
+</html>

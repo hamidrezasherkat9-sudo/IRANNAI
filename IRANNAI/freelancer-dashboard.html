@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d16">
+    <title>پنل مجری | IRANNAI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="freelancer-dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">IR</span>
+            <span class="brand-text">IRANNAI</span>
+        </a>
+
+        <div class="sidebar-caption">فضای کاری مجری</div>
+
+        <nav class="sidebar-nav">
+            <a href="#overview" class="nav-link active">
+                <span class="nav-icon">◈</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="#find-projects" class="nav-link">
+                <span class="nav-icon">⌕</span>
+                <span>پیدا کردن پروژه</span>
+                <span class="nav-count">جدید</span>
+            </a>
+
+            <a href="#my-offers" class="nav-link">
+                <span class="nav-icon">↗</span>
+                <span>پیشنهادهای من</span>
+                <span class="nav-number" id="myOffersCount">۰</span>
+            </a>
+
+            <a href="#my-work" class="nav-link">
+                <span class="nav-icon">▣</span>
+                <span>همکاری‌های من</span>
+            </a>
+
+            <a href="#wallet" class="nav-link">
+                <span class="nav-icon">◇</span>
+                <span>کیف پول و اعتبار</span>
+            </a>
+
+            <a href="#portfolio" class="nav-link">
+                <span class="nav-icon">▧</span>
+                <span>نمونه‌کارهای من</span>
+            </a>
+
+            <a href="#notifications" class="nav-link">
+                <span class="nav-icon">◉</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <a href="#profile" class="nav-link">
+                <span class="nav-icon">◎</span>
+                <span>پروفایل حرفه‌ای</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+                <strong>به راهنمایی نیاز داری؟</strong>
+                <p>با مرکز پشتیبانی IRANNAI در ارتباط باش.</p>
+                <a href="#support">مرکز پشتیبانی ←</a>
+            </div>
+
+            <a href="index.html" class="back-to-site">
+                <span>↙</span>
+                بازگشت به سایت
+            </a>
+
+            <div class="sidebar-version">IRANNAI WORKSPACE · 01.0</div>
+        </div>
+    </aside>
+
+
+    <!-- Main -->
+    <main class="main-content" id="overview">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="breadcrumb">
+                <span>فضای کاری</span>
+                <span class="breadcrumb-separator">/</span>
+                <strong>داشبورد مجری</strong>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="icon-button" id="notificationButton" aria-label="اعلان‌ها">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <a href="#profile" class="user-profile">
+                    <div class="user-avatar">م</div>
+                    <div class="user-info">
+                        <strong id="freelancerDisplayName">مجری عزیز</strong>
+                        <span>حساب مجری</span>
+                    </div>
+                    <span class="profile-chevron">⌄</span>
+                </a>
+            </div>
+        </header>
+
+
+        <!-- Welcome -->
+        <section class="welcome-section">
+            <div class="welcome-content">
+                <div class="welcome-eyebrow">
+                    <span class="live-dot"></span>
+                    FREELANCER WORKSPACE
+                </div>
+
+                <h1>استعدادت رو به <span>فرصت</span> تبدیل کن.</h1>
+
+                <p>
+                    پروژه‌های مناسب خودت رو پیدا کن، پیشنهاد حرفه‌ای بفرست
+                    و مسیر همکاری‌های جدیدت رو بساز.
+                </p>
+
+                <div class="welcome-actions">
+                    <a href="#find-projects" class="primary-button">
+                        پیدا کردن پروژه
+                        <span>←</span>
+                    </a>
+
+                    <a href="#profile" class="secondary-button">
+                        تکمیل پروفایل
+                    </a>
+                </div>
+            </div>
+
+            <div class="welcome-visual" aria-hidden="true">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-orbit orbit-three"></div>
+
+                <div class="visual-core">
+                    <span>IR</span>
+                </div>
+
+                <div class="visual-point point-one"></div>
+                <div class="visual-point point-two"></div>
+                <div class="visual-point point-three"></div>
+
+                <div class="visual-label">YOUR NEXT OPPORTUNITY</div>
+            </div>
+
+            <div class="welcome-bottom-line">
+                <span>فرصت‌های تازه منتظر مهارت تو هستند</span>
+                <span class="welcome-line"></span>
+            </div>
+        </section>
+
+
+        <!-- Stats -->
+        <section class="stats-grid">
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon cyan">↗</span>
+                    <span class="stat-label">پیشنهادهای ارسال‌شده</span>
+                </div>
+                <strong class="stat-value" id="totalMyOffers">۰</strong>
+                <span class="stat-footnote">مجموع پیشنهادهای همکاری</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon purple">◈</span>
+                    <span class="stat-label">پیشنهادهای در انتظار</span>
+                </div>
+                <strong class="stat-value" id="pendingMyOffers">۰</strong>
+                <span class="stat-footnote">منتظر پاسخ کارفرما</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon green">✓</span>
+                    <span class="stat-label">همکاری‌های پذیرفته‌شده</span>
+                </div>
+                <strong class="stat-value" id="acceptedMyOffers">۰</strong>
+                <span class="stat-footnote">فرصت‌های تبدیل‌شده به همکاری</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon orange">◇</span>
+                    <span class="stat-label">اعتبار حساب</span>
+                </div>
+                <strong class="stat-value" id="walletCredit">۰</strong>
+                <span class="stat-footnote">واحد اعتبار نمایشی</span>
+            </article>
+        </section>
+
+
+        <!-- Find Projects -->
+        <section class="content-section" id="find-projects">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">DISCOVER OPPORTUNITIES</span>
+                    <h2>پروژه‌های مناسب تو</h2>
+                    <p>فرصت‌های همکاری را بررسی کن و برای پروژه‌های مناسب پیشنهاد بفرست.</p>
+                </div>
+
+                <a href="index.html#categories" class="text-link">
+                    مشاهده همه پروژه‌ها ←
+                </a>
+            </div>
+
+            <div class="search-panel">
+                <div class="search-field">
+                    <span>⌕</span>
+                    <input type="search" id="projectSearch" placeholder="عنوان پروژه یا مهارت موردنظر را جست‌وجو کن...">
+                </div>
+
+                <select id="projectCategory">
+                    <option value="all">همه دسته‌بندی‌ها</option>
+                    <option value="طراحی سایت">طراحی سایت</option>
+                    <option value="سئو و بازاریابی">سئو و بازاریابی</option>
+                    <option value="برنامه‌نویسی">برنامه‌نویسی</option>
+                    <option value="طراحی گرافیک و UI/UX">طراحی گرافیک و UI/UX</option>
+                    <option value="محتوا و ترجمه">محتوا و ترجمه</option>
+                    <option value="معماری و طراحی داخلی">معماری و طراحی داخلی</option>
+                    <option value="خدمات اداری و کسب‌وکار">خدمات اداری و کسب‌وکار</option>
+                </select>
+            </div>
+
+            <div class="project-feed" id="availableProjectList">
+                <div class="empty-state" id="availableProjectEmpty">
+                    <div class="empty-icon">⌕</div>
+                    <h3>در حال آماده‌سازی فرصت‌های همکاری</h3>
+                    <p>پروژه‌های ثبت‌شده در این بخش نمایش داده خواهند شد.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- My Offers -->
+        <section class="content-section" id="my-offers">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">YOUR PROPOSALS</span>
+                    <h2>پیشنهادهای من</h2>
+                    <p>وضعیت پیشنهادهایی که برای پروژه‌ها ارسال کرده‌ای را پیگیری کن.</p>
+                </div>
+
+                <span class="section-counter" id="myOffersSectionCount">۰ پیشنهاد</span>
+            </div>
+
+            <div class="offer-feed" id="freelancerOfferList">
+                <div class="empty-state" id="myOffersEmpty">
+                    <div class="empty-icon">↗</div>
+                    <h3>هنوز پیشنهادی ارسال نکرده‌ای</h3>
+                    <p>با انتخاب یک پروژه مناسب، اولین پیشنهاد همکاری خودت را ثبت کن.</p>
+                    <a href="#find-projects" class="primary-button">جست‌وجوی پروژه</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- My Work -->
+        <section class="content-section" id="my-work">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">ACTIVE COLLABORATIONS</span>
+                    <h2>همکاری‌های من</h2>
+                    <p>پروژه‌هایی که پیشنهاد تو برای آن‌ها پذیرفته شده است.</p>
+                </div>
+            </div>
+
+            <div class="work-grid" id="myWorkList">
+                <div class="empty-state" id="myWorkEmpty">
+                    <div class="empty-icon">▣</div>
+                    <h3>هنوز همکاری فعالی نداری</h3>
+                    <p>پس از پذیرش پیشنهاد توسط کارفرما، پروژه اینجا نمایش داده می‌شود.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Wallet -->
+        <section class="content-section" id="wallet">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">WALLET & MEMBERSHIP</span>
+                    <h2>کیف پول و اعتبار</h2>
+                    <p>اعتبار موردنیاز برای ارسال پیشنهادهای همکاری را مدیریت کن.</p>
+                </div>
+            </div>
+
+            <div class="wallet-panel">
+                <div class="wallet-main">
+                    <span class="wallet-caption">اعتبار فعلی حساب</span>
+                    <strong><span id="walletCreditLarge">۰</span> <small>واحد</small></strong>
+                    <p>این بخش در نسخه نمایشی است و هنوز تراکنش واقعی انجام نمی‌دهد.</p>
+                    <button class="primary-button" id="buyCreditButton" type="button">
+                        مشاهده پلن‌های اعتبار
+                        <span>←</span>
+                    </button>
+                </div>
+
+                <div class="wallet-decoration">
+                    <div class="wallet-circle"></div>
+                    <div class="wallet-card-shape">IRANNAI</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Portfolio -->
+        <section class="content-section" id="portfolio">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">YOUR PROFESSIONAL IDENTITY</span>
+                    <h2>نمونه‌کارهای من</h2>
+                    <p>مهارت و تجربه‌ات را به کارفرماها نشان بده.</p>
+                </div>
+
+                <button class="outline-button" type="button" id="addPortfolioButton">
+                    + افزودن نمونه‌کار
+                </button>
+            </div>
+
+            <div class="portfolio-placeholder">
+                <div class="portfolio-symbol">▧</div>
+                <div>
+                    <h3>ویترین حرفه‌ای تو</h3>
+                    <p>نمونه‌کارهایت در این قسمت قرار می‌گیرند تا کارفرماها بهتر با توانایی‌هایت آشنا شوند.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Notifications -->
+        <section class="content-section" id="notifications">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">ACTIVITY CENTER</span>
+                    <h2>اعلان‌ها</h2>
+                    <p>پیام‌ها و تغییرات مربوط به فعالیت‌هایت.</p>
+                </div>
+            </div>
+
+            <div class="notification-placeholder">
+                <span>◉</span>
+                <p>اعلان جدیدی برای نمایش وجود ندارد.</p>
+            </div>
+        </section>
+
+
+        <!-- Profile -->
+        <section class="content-section" id="profile">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">YOUR PROFILE</span>
+                    <h2>پروفایل حرفه‌ای</h2>
+                    <p>اطلاعات و مشخصات حرفه‌ای خودت را مدیریت کن.</p>
+                </div>
+
+                <button class="outline-button" type="button" id="editProfileButton">
+                    ویرایش پروفایل
+                </button>
+            </div>
+
+            <div class="profile-panel">
+                <div class="profile-avatar-large">م</div>
+                <div class="profile-details">
+                    <h3 id="profileName">مجری IRANNAI</h3>
+                    <span class="profile-role">عضو جامعه مجریان</span>
+                    <p>با تکمیل مهارت‌ها و نمونه‌کارها، پروفایل حرفه‌ای خودت را بساز.</p>
+                </div>
+                <div class="profile-completion">
+                    <span>تکمیل پروفایل</span>
+                    <strong>۰٪</strong>
+                    <div class="completion-track"><span></span></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Support -->
+        <section class="support-strip" id="support">
+            <div>
+                <span class="section-eyebrow">WE ARE HERE TO HELP</span>
+                <h2>برای شروع یک همکاری حرفه‌ای آماده‌ای؟</h2>
+                <p>اگر در استفاده از امکانات IRANNAI به راهنمایی نیاز داری، با ما در ارتباط باش.</p>
+            </div>
+            <a href="mailto:support@irannai.ir" class="support-link">ارتباط با پشتیبانی ←</a>
+        </section>
+
+
+        <footer class="dashboard-footer">
+            <span>© 2026 IRANNAI — تمام حقوق محفوظ است.</span>
+            <span>ساخته‌شده برای فرصت‌های بهتر</span>
+        </footer>
+
+    </main>
+</div>
+
+<div class="toast" id="freelancerToast" role="status" aria-live="polite"></div>
+
+<script src="freelancer-dashboard.js"></script>
+</body>
+</html>
